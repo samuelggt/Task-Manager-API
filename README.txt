@@ -28,8 +28,3 @@
 - Filtrado de tareas por estado o fecha de vencimiento.
 - Roles y autorización en endpoints.
 - Documentación con Swagger.
-
-Opcional avanzado:
-- Paginación en listados.
-- Tests unitarios para servicios y controladores.
-- Soft delete en proyectos/tareas
