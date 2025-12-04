@@ -1,0 +1,9 @@
+Lista de los paquetes que se han instalado para que el proyecto funcione
+
+- Microsoft.EntityFrameworkCore
+- Microsoft.EntityFrameworkCore.SqlServer
+- Microsoft.EntityFrameworkCore.Tools
+- Swashbuckle.AspNetCore --version 6.6.0
+- Microsoft.AspNetCore.OpenApi
+- Microsoft.AspNetCore.Authentication.JwtBearer
+- BCrypt.Net-Next
